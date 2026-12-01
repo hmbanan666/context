@@ -29,7 +29,7 @@
     "@types/node": "24.19.2",
     "@types/ssh2": "1.15.6",
     "typescript": "7.0.2",
-    "vite-plus": "1.4.0"
+    "vite-plus": "1.5.1"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "3.1161.0",
